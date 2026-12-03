@@ -1,0 +1,29 @@
+[
+    {
+        "date": "2026",
+        "title": "Warehouseman",
+        "place": "ITURRI",
+        "tasks": [
+            "Receiving fabric and checking deliveries",
+            "Managing stock and inventory counts"
+        ]
+    },
+    {
+        "date": "2019 – Present",
+        "title": "Graphic Designer",
+        "place": "Freelance",
+        "tasks": [
+            "Visual identities, logos and posters",
+            "Social media visuals and website layouts"
+        ]
+    },
+    {
+        "date": "2019 – 2024",
+        "title": "Social Media Manager",
+        "place": "Instagram page",
+        "tasks": [
+            "Planning content and designing every post",
+            "Growing and engaging the audience"
+        ]
+    }
+]
